@@ -864,4 +864,21 @@ NSString * const KILabelLinkKey = @"link";
     return restyled;
 }
 
+#pragma mark - Menu items
+
+- (BOOL)canPerformAction:(SEL)action withSender:(id)sender {
+    if (action == @selector(printToConsole) || action == @selector(copy:)) {
+        return YES;
+    }
+    else {
+        return NO;
+    }
+}
+
+- (void)printToConsole {
+    
+}
+
+
+
 @end
